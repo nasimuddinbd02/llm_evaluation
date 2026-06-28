@@ -1,0 +1,36 @@
+# ── Core evaluation ──────────────────────────────────────────────────────────
+# NOTE: ragas 0.4.3 has a broken import in llms/base.py when used with
+# langchain-community >= 0.4.x (ChatVertexAI was moved out of langchain-community).
+# Apply the patch in .venv/Lib/site-packages/ragas/llms/base.py:
+#   wrap the `from langchain_community.chat_models.vertexai import ChatVertexAI`
+#   import in a try/except block.
+ragas==0.4.3
+
+# ── LangChain stack ───────────────────────────────────────────────────────────
+langchain==1.3.11
+langchain-core==1.4.8
+langchain-openai==1.3.3
+langchain-text-splitters==1.1.2
+langchain-chroma==1.1.0
+
+# ── Vector store ──────────────────────────────────────────────────────────────
+chromadb==1.5.9
+
+# ── OpenAI ────────────────────────────────────────────────────────────────────
+openai==2.44.0
+tiktoken==0.13.0
+instructor==1.15.3
+
+# ── Data ──────────────────────────────────────────────────────────────────────
+datasets==5.0.0
+pandas==3.0.3
+numpy==2.5.0
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv==1.2.2
+tqdm==4.68.3
+pydantic==2.13.4
+httpx==0.28.1
+
+# ── DeepEval evaluation framework ─────────────────────────────────────────────
+deepeval==4.0.7
